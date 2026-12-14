@@ -367,7 +367,7 @@ body.in-anat .float{transform:translateY(150%)}
 <script>
 (function(){
   // Validade da prévia (ano, mês-1, dia). Depois dessa data o site mostra o aviso.
-  var EXPIRA = new Date(2026, 11, 3, 23, 59);
+  var EXPIRA = new Date(2026, 11, 31, 23, 59);
   if (new Date() > EXPIRA) {
     document.body.innerHTML = '<div class="as-exp"><div><h2>Prévia expirada</h2><p>Este é um projeto de demonstração da Andrade Studio. Para ver o site da Big Brasa, fale com a Ingryd.</p></div></div>';
     document.body.style.overflow = 'hidden';
